@@ -1,0 +1,6 @@
+{
+  "name": "Daddy Yankee — La Postal",
+  "description": "Interactive WebGL, GLSL shader, and GSAP editorial retrospective celebrating Daddy Yankee from 1990 to La Postal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
